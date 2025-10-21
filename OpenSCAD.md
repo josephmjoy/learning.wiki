@@ -6,5 +6,5 @@
 
 ## BOLS2
 
-1. **BOLS2https://github.com/BelfrySCAD/BOSL2/wiki
+1. https://github.com/BelfrySCAD/BOSL2/wiki
 
